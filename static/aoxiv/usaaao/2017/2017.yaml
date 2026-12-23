@@ -3,10 +3,12 @@ name: "USAAAO 2017"
 papers:
   - category: "First Round"
     examDuration: 75
-    link: "/aoxiv/usaaao/2017/first_round_solutions.pdf"
+    link: "/aoxiv/usaaao/2017/paper.pdf"
+    solutionLink: "/aoxiv/usaaao/2017/first_round_solutions.pdf"
 
   - category: "NAC"
     examDuration: 150
+    link: "/aoxiv/usaaao/2017/paper.pdf"
     solutionLink: "/aoxiv/usaaao/2017/solutions.pdf"
 
 problems:
