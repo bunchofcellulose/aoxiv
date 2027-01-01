@@ -1,0 +1,67 @@
+name: "SAO 2025"
+location: "Singapore"
+link: "https://astronomy.sg/singapore-astronomy-olympiad/"
+
+papers:
+  - category: "Theory"
+    link: "/aoxiv/sao/2025/theory.pdf"
+  - category: "Data Analysis"
+    link: "/aoxiv/sao/2025/data_analysis.pdf"
+  - category: "Observation"
+    link: "/aoxiv/sao/2025/observation.pdf"
+
+problems:
+  - id: "sao-2025-1"
+    number: "1"
+    name: "Cepheid"
+    maxScore: 14
+    category: "Theory"
+
+  - id: "sao-2025-2"
+    number: "2"
+    name: "Precession"
+    maxScore: 18
+    category: "Theory"
+
+  - id: "sao-2025-3"
+    number: "3"
+    name: "Transfers"
+    maxScore: 18
+    category: "Theory"
+
+  - id: "sao-2025-4"
+    number: "4"
+    name: "The Observable Universe"
+    maxScore: 16
+    category: "Theory"
+
+  - id: "sao-2025-5"
+    number: "5"
+    name: "Colonisation of Mars"
+    maxScore: 17
+    category: "Theory"
+
+  - id: "sao-2025-6"
+    number: "6"
+    name: "Strallax Lumina"
+    maxScore: 25
+    category: "Theory"
+
+  - id: "sao-2025-1d"
+    number: "1"
+    name: "Cosmological Distance Ladder"
+    maxScore: 24
+    category: "Data Analysis"
+
+  - id: "sao-2025-2d"
+    number: "2"
+    name: "Faber-Jackson Relation"
+    maxScore: 21
+    category: "Data Analysis"
+  
+  - id: "sao-2025-1o"
+    number: "1"
+    name: "Star Maps"
+    maxScore: 27
+    category: "Observation"
+
