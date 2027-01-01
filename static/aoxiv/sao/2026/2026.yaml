@@ -1,0 +1,67 @@
+name: "SAO 2026"
+location: "Singapore"
+link: "https://astronomy.sg/singapore-astronomy-olympiad/"
+
+papers:
+  - category: "Theory"
+    link: "/aoxiv/sao/2026/theory.pdf"
+  - category: "Data Analysis"
+    link: "/aoxiv/sao/2026/data_analysis.pdf"
+  - category: "Observation"
+    link: "/aoxiv/sao/2026/observation.pdf"
+
+problems:
+  - id: "sao-2026-1"
+    number: "1"
+    name: "Stellar Aberration"
+    maxScore: 20
+    category: "Theory"
+
+  - id: "sao-2026-2"
+    number: "2"
+    name: "Binary Accretion"
+    maxScore: 48
+    category: "Theory"
+
+  - id: "sao-2026-3"
+    number: "3"
+    name: "Back in my Days..."
+    maxScore: 12
+    category: "Theory"
+
+  - id: "sao-2026-4"
+    number: "4"
+    name: "Brighter than the Sun"
+    maxScore: 19
+    category: "Theory"
+
+  - id: "sao-2026-5"
+    number: "5"
+    name: "Space Shenanigans"
+    maxScore: 24
+    category: "Theory"
+
+  - id: "sao-2026-1d"
+    number: "1"
+    name: "Path of the Sun"
+    maxScore: 25
+    category: "Data Analysis"
+
+  - id: "sao-2026-2d"
+    number: "2"
+    name: "Far Far Away"
+    maxScore: 20
+    category: "Data Analysis"
+  
+  - id: "sao-2026-1o"
+    number: "1"
+    name: "Guess Who?"
+    maxScore: 25
+    category: "Observation"
+
+  - id: "sao-2026-2o"
+    number: "2"
+    name: "Can You See Me?"
+    maxScore: 20
+    category: "Observation"
+
